@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @angelicastarlux ♡
+- 👋 Hi, I’m @glitterangel-byte (Angelica) ♡
 - 👀 I’m interested in ... My Little Pony, Monster High, Animal Crossing, The Sims 4, Poppy & many things ! .. ♡
 - 🌱 I’m currently learning ... Javascript, Node.js, Python & more. ♡
 - 💞️ I’m looking to collaborate on ... Building an artist musician page for my music &
