@@ -1,4 +1,7 @@
 
+![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF69B4&center=true&width=600&lines=Welcome+to+Angelica's+World!;Singer+%7C+Songwriter+%7C+Developer;Creating+Music+and+Magic!)
+
+
 <p align="center">
   <a href="https://impoppy.com/">
     <img src="HWaTwb2XYAA6MAT.jpeg" alt="Poppy" width="800">
@@ -13,8 +16,6 @@
 - 📫 How to reach me ...Check profile. ♡
 - 😄 Pronouns: ...She/Her ♡
 - ⚡ Fun fact: ...I am an artist. ♡
-
-![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF69B4&center=true&width=600&lines=Welcome+to+Angelica's+World!;Singer+%7C+Songwriter+%7C+Developer;Creating+Music+and+Magic!)
 
 <!---
 glitterangel-byte/glitterangel-byte is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
