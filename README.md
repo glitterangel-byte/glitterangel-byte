@@ -1,3 +1,4 @@
+
 - 👋 Hi, I’m @glitterangel-byte (Angelica) ♡
 - 👀 I’m interested in ... My Little Pony, Monster High, Animal Crossing, The Sims 4, Poppy & many things ! .. ♡
 - 🌱 I’m currently learning ... Javascript, Node.js, Python & more. ♡
@@ -7,7 +8,9 @@
 - 😄 Pronouns: ...She/Her ♡
 - ⚡ Fun fact: ...I am an artist. ♡
 
+![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF69B4&center=true&width=600&lines=Welcome+to+Angelica's+World!;Singer+%7C+Songwriter+%7C+Developer;Creating+Music+and+Magic!)
+
 <!---
-angelicastarlux/angelicastarlux is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+glitterangel-byte/glitterangel-byte is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
