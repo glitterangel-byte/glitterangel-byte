@@ -1,4 +1,10 @@
 
+<p align="center">
+  <a href="https://impoppy.com/">
+    <img src="HWaTwb2XYAA6MAT.jpeg" alt="Poppy" width="800">
+  </a>
+</p>
+
 - 👋 Hi, I’m @glitterangel-byte (Angelica) ♡
 - 👀 I’m interested in ... My Little Pony, Monster High, Animal Crossing, The Sims 4, Poppy & many things ! .. ♡
 - 🌱 I’m currently learning ... Javascript, Node.js, Python & more. ♡
